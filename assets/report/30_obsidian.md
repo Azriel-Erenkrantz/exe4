@@ -12,12 +12,19 @@ community. Three vaults are produced:
 - `vault/before/` — member graph foldered by **file-based** module (the current architecture).
 - `vault/after/` — member graph foldered by the **RL-optimised** module assignment.
 
-The figures below are matplotlib renders of the member dependency graph that stand in for the
-Obsidian Graph-View screenshots (identical data; the vaults reproduce them interactively). The
-**same spring layout** is used for both, so every visual difference is attributable solely to the
-re-colouring (re-modularization).
+Each subsection below pairs the **live Obsidian Graph-View screenshot** (the actual vault opened
+in Obsidian) with a matplotlib render of the same member dependency graph. The matplotlib renders
+share **one spring layout** across before/after, so every difference there is attributable solely
+to the re-colouring (re-modularization).
 
 ### "Before" — the current architecture
+
+*Obsidian Graph View of `vault/before/` — the left panel lists the original file-based skills
+(`analyze`, `convert_pdf`, `gh`, …):*
+
+![Before — Obsidian Graph View of the file-based vault](assets/screenshots/obsidian_before.png)
+
+*Matplotlib render of the same member dependency graph (coloured by file module):*
 
 ![Before — file-based modules](%%fig_graph_before%%)
 
@@ -33,6 +40,13 @@ single points through which most marketplace traffic flows — the structural bo
 asks us to identify.
 
 ### "After" — the RL-optimised architecture
+
+*Obsidian Graph View of `vault/after/` — the left panel now lists the agent's re-derived modules
+(`module_00 … module_29`):*
+
+![After — Obsidian Graph View of the RL-optimized vault](assets/screenshots/obsidian_after.png)
+
+*Matplotlib render of the same member dependency graph (coloured by RL module):*
 
 ![After — RL-optimized modules](%%fig_graph_after%%)
 

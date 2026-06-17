@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "subject_repo_url": "https://github.com/ericwang915/PythonClaw.git",
+  "subject_repo_dir": "external/PythonClaw",
+  "skills_module_roots": [
+    "external/PythonClaw/pythonclaw/core/skill_loader.py",
+    "external/PythonClaw/pythonclaw/core/skillhub.py",
+    "external/PythonClaw/pythonclaw/core/tools.py",
+    "external/PythonClaw/pythonclaw/core/utils.py",
+    "external/PythonClaw/pythonclaw/templates/skills"
+  ],
+  "graph_json": "data/graph.json",
+  "vault_dir": "vault",
+  "results_dir": "results",
+  "figures_dir": "results/figures",
+  "checkpoints_dir": "results/checkpoints"
+}

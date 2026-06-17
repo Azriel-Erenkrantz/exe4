@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "default": {
+    "max_calls_per_minute": 30,
+    "max_retries": 3,
+    "backoff_base_seconds": 1.0,
+    "backoff_max_seconds": 30.0,
+    "queue_overflow_calls": true
+  },
+  "providers": {
+    "github": { "max_calls_per_minute": 60 },
+    "clawhub": { "max_calls_per_minute": 20 }
+  },
+  "_comment": "Consumed by ApiGatekeeper. Rates are config-driven, never hardcoded. This project is offline-first, but any external fetch (clone, ClawHub) must pass through the gatekeeper."
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "include_globs": ["*.py"],
+  "exclude_dir_names": ["__pycache__", ".git", "tests", ".ruff_cache"],
+  "granularity": "function",
+  "edge_weights": {
+    "import": 1.0,
+    "call": 2.0,
+    "contains": 0.5,
+    "reference": 1.0
+  },
+  "drop_external_imports": true,
+  "self_loops": false,
+  "_comment": "granularity=function builds the finest graph (functions+classes+modules). edge_weights bias the modularity objective toward grouping call-coupled code."
+}

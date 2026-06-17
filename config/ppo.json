@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_epsilon": 0.2,
+  "value_coef": 0.5,
+  "entropy_coef": 0.01,
+  "max_grad_norm": 0.5,
+  "learning_rate": 0.0003,
+  "hidden_dim": 64,
+  "ppo_epochs": 4,
+  "minibatch_size": 64,
+  "rollout_steps": 256,
+  "total_iterations": 60,
+  "seed": 7,
+  "device": "cpu",
+  "_comment": "clip_epsilon=0.2 keeps each refactor step inside the PPO trust region; gae_lambda=0.95 balances Critic bias against long-horizon architectural credit assignment."
+}

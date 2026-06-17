@@ -18,6 +18,10 @@ htmlcov/
 # uv.lock IS committed (reproducible builds); the cache is not.
 .uv/
 
+# ── Obsidian scratch/workspace noise (keep the notes, drop the cruft) ──────
+vault/**/Untitled*
+vault/**/.obsidian/workspace.json
+
 # ── Project artefacts ─────────────────────────────────────────────────────
 # Cloned subject repository (re-cloneable; not part of our source).
 external/
